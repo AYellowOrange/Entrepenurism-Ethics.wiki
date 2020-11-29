@@ -32,4 +32,4 @@ We want Steve on our board because he is one of the most honest, open and authen
 
 Chad created Youtube back in 2005 and resigned from the position in 2010.
 
-We want him on our board because since Youtube was one the fastest growing websites back then and still is. We want to compete with Youtube as one of the biggest platforms to share content, he can help us understand what needs to happen in order to make sure things are running smoothly, how the algorithm works on Youtube, and the types of videos people like to watch. With him on board, it’ll be easier to understand the social media we are dealing with.
+We want him on our board because since Youtube was one the fastest growing websites back then and still is. We want to compete with Youtube as its one of the biggest platforms to share content. He can help us understand what needs to happen in order to make sure things are running smoothly, how the algorithm works on Youtube, and the types of videos people like to watch. With him on board, it’ll be easier to understand the social media we are dealing with.
