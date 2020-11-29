@@ -37,13 +37,15 @@ Welcome to BitSmile, the social media platform where you can feel safe, free, an
 
 **James:**
 
+![](https://github.com/AYellowOrange/Entrepenurism-Ethics/blob/master/james.JPG)
+
 James Cazares is a student at California State University East Bay. He is currently earning his degree in computer science and plans to graduate in the coming years. When he is not working his IT job, James likes to use his free time to play video games as well as the guitar. As an average young adult, James is a consumer of social media in all its forms including, twitter, facebook etc. The goal of this company is to create a social media platform such as these but without the need for stealing its users data. Although this will definitely slow the rate at which the company grows its income, it is what James believes is most important. He hopes that once the company grows in popularity that investors and advertisers will fuel the company economically without having to trade people's personal information.
 
 
 
 **Juan:**
 
-
+![](https://github.com/AYellowOrange/Entrepenurism-Ethics/blob/master/juan.jpg)
 
 Juan Diego Carranza is currently a student at California State University East Bay. He is a third year student and is majoring in Computer Science. Juan likes to play sports and video games during his off-time. Juan also likes to spend his time on social media. As he is currently on Instagram, Snapchat, TikTok, and LinkedIn. But Juan is more active on Twitter, and spends most of his time there than on any other social media. Juan is a big fan of social media, as he uses it to interact with others, entertainment, and as a news platform. Juan is big on privacy, which is why this company has value to him, he wants to feel safe and for everyone to feel safe with the platform. He sees this as an opportunity for those who aren’t on social media to get engaged with it, and know that they are being protected. 
 
@@ -51,10 +53,15 @@ Juan Diego Carranza is currently a student at California State University East B
 
 **Franky:**
 
+![](https://github.com/AYellowOrange/Entrepenurism-Ethics/blob/master/franky.png)
+
+
 Franky Martinez Orellana is a student at California State University and is currently a third year studying Computer Science. During his free time, Franky likes to talk with friends, play video games, and play sports. A lot of his time, just like most people, is spent on social media such as Youtube, Snapchat, Twitter, and Instagram. Franky spends most of his time Twitter and Snapchat, these are where he interacts with people the most, it’s also where he gets most of his news from. Franky believes that the most important thing a social media app should focus on is privacy, he sees privacy as a major problem today. Franky’s goal is make people safe, make them feel like they can use social media without fearing anything and just browsing in peace. He hopes with this company, as it keeps growing it shows companies the importance of privacy and he wishes that it makes a change on how other social media apps handle their data collecting. 
 
 **Rahul:**
+
 ![](https://github.com/AYellowOrange/Entrepenurism-Ethics/blob/master/128749696_189334602737587_8307736187052834708_n.jpg)
+
 	Rahul Ravi is a student at California State University and is currently a second year studying Computer Science. He is dedicated to work in the video game industry and has developed multiple projects with his friends. He also is passionate about how things look and feel for the consumer. Apps such as Instagram, Snapchat, Twitter and other social media apps are fascinating in how they keep consumers on their apps with intuitive design. The reason why this company resonated with Rahul is because social media giants such as Youtube and Tiktok are so saturated with content creators don’t give young talent a chance to showcase who they are and all the while taking data to be able to target consumers with ads. This app will give a chance for creators to make a name for themselves and be able to sustain themselves to keep doing it.
 
 **Strategy:**
