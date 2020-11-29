@@ -1,16 +1,28 @@
 Name: BitSmile
+
 **Long Term Vision Statement:**
+
 What are the goals?
+
 -To make people smile
+
 -Never sell data
+
 -Provide a platform for all
+
 Where did your idea come from?
+
 -Controversy regarding tiktok
+
 -A social media app that keeps your privacy PRIVATE
+
 -Comparing other social apps and their data policies
+
 What engages our passions?
+
 -To be able to provide a platform for everyone to use and give creators a chance to be successful
 What is the impact we are hoping to achieve?
+
 -To be an alternative to social media apps that use data for nefarious purposes and give content creators a place on an unsaturated platform
 
 **External opportunities that exist:**
