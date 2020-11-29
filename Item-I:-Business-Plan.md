@@ -12,6 +12,7 @@ What engages our passions?
 -To be able to provide a platform for everyone to use and give creators a chance to be successful
 What is the impact we are hoping to achieve?
 -To be an alternative to social media apps that use data for nefarious purposes and give content creators a place on an unsaturated platform
+
 **External opportunities that exist:**
 	Out of the social media giants that we currently have, (facebook, instagram, snapchat, etc), none of them provide the privacy we are looking for. There are of course smaller media platforms that try to do this but they attempt to fight head on with facebook which is a difficult task.
 
