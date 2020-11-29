@@ -2,7 +2,7 @@
 
 ## Core Values -
 
-BitSmile would like to be thought of as the app you can openly and freely browse in your free time to put a smile on your face. When you see that another social media company has been a victim of data breaches, you'll rest easy knowing that with BitSmile, we take privacy and security to the highest degree and would never ask for more than necessary information during account creation. We would also like to make our privacy policies very clear and fair to our consumers so they never have to guess if their data is being sold off by us and what we are doing with that data. We truly believe that every user has a right to their data as well as the knowledge as to what we do with it.
+BitSmile would like to be thought of as the app you can openly and freely browse to put a smile on your face. When you see that another social media company has been a victim of data breaches, you'll rest easy knowing that with BitSmile, we take privacy and security to the highest degree and would never ask for more than necessary information during account creation. We would also like to make our privacy policies very clear and fair to our consumers so they never have to guess if their data is being sold off by us and what we are doing with that data. We truly believe that every user has a right to their data as well as the knowledge as to what we do with it.
 
 ## Motivation -
  
