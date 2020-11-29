@@ -1,1 +1,1 @@
-Welcome to the Entrepenurism-Ethics wiki!
+Welcome to BitSmile!
