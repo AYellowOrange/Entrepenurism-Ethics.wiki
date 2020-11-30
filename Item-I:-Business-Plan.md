@@ -60,15 +60,22 @@ Rahul Ravi is a student at California State University and is currently a second
 
 **Strategy:**
 What are our objectives/key milestones?
+
 -Make people feel safe while using our app
 -We don’t want data being sold
+
 What do we want our key results to be? 
+
 -People to trust our company with their privacy
 -We want people to enjoy their time on our app
 -What kind of content people watch/listen on our app whether it’s music, podcasts, montages, short films etc
+
 How to measure success metrics on our OKRS
+
 -We can measure success metrics by watch time, clicks, views and types of content people watch
+
 How does BitSmile differentiate from competitors (Tik Tok)
+
 -Creators share their content based on geographical locations
 -Data isn’t being sold, you keep your data private
 -We don’t ask people for their location, we want people to browse privately
@@ -78,4 +85,5 @@ How does BitSmile differentiate from competitors (Tik Tok)
 
 
 **Slogan:** 
+
 Pursuing excellence in a productive environment
